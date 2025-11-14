@@ -1,0 +1,123 @@
+h1 {
+    color: #d995ff;
+    text-align:center;
+    font-family: serif;
+}
+li {
+    color: #ffffff;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    top: 50px;
+}
+p {
+    color: #fffffff2;
+}
+body {
+    background-color: #000000f2;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      
+    }
+
+ul {
+    text-align: center;
+     padding: 300px;
+    padding: 200px;
+    font-weight: 400;
+    font-family: serif;
+    background-color: #d995ff; 
+  color: #d995ff;             
+  padding: 5px;            
+  border-radius: 8px;   
+}
+p { 
+    text-align:center;
+ color: floralwhite;
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+ font-size: 15px;
+
+}
+
+a {
+
+    text-align: center;
+}
+
+div { 
+    display: flex;              
+  justify-content: center;      
+  gap: 50px;                      
+  background-color: #ff6afc;       
+  padding: 10px 15px;                
+  color: white;                
+  text-decoration: none;        
+  padding: 10px 15px;           
+  background-color: #ff6afc;    
+  border-radius: 8px;           
+  font-family: Arial, sans-serif;
+  transition: 0.3s; 
+  background-color: #d96aff;
+  font-size: 18px;
+}
+img {
+    width: 300px;
+    position: relative;
+    
+    width: 300px;
+      border-radius: 10px;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+li{
+  position: relative;
+  top: 20px;
+}
+footer{
+  color: floralwhite;
+  position: relative;
+  top: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+ 
+}
+
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+  }
+
+  nav a {
+    padding: 8px 10px;
+    font-size: 0.95rem;
+  }
+
+  .filmes {
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  }
+}
+
+
+@media (max-width: 480px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    flex-direction: column;
+  }
+
+  .galeria {
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 15px;
+  }
+
+  footer {
+    font-size: 0.8rem;
+  }
+}

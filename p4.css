@@ -1,0 +1,199 @@
+div { 
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    color: white;
+    padding: 10px 15px;
+    background-color: #d96aff;
+    border-radius: 8px;
+    font-family: arial, sans-serif;
+    transition: 0.3s;
+    background-color: #d96aff;
+    font-size: 18px;
+    text-decoration: none;
+}
+h1 {
+   color: #d995ff;
+  font-family: serif;
+  
+}
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+
+header {
+    background-color: #d66aff; 
+    padding: 15px 0;
+}
+
+header h1 {
+    color: white;
+    font-size: 28px;
+    margin: 0;
+}
+
+
+nav {
+    background-color: #d66aff;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 10px 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+form {
+    max-width: 80%;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+label {
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+input[type="text"], input[type="email"], input[type="message"], input [type="stars"],
+textarea {
+    width: 90%;
+    max-width: 1400px;
+    background-color: #111;
+    border: 1px solid #d66aff;
+    border-radius: 6px;
+    color: #fff;
+    padding: 12px;
+    font-size: 15px;
+    margin-top: 8px;
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+
+.stars {
+    margin-top: 15px;
+    font-size: 25px;
+}
+
+.stars i {
+    color: gray;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.stars i:hover,
+.stars i.active {
+    color: #d66aff;
+}
+
+
+button {
+    background-color: #d66aff;
+    border: none;
+    color: #fff;
+    font-weight: 600;
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin-top: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #b64de0;
+}
+
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    input, textarea {
+        width: 95%;
+    }
+
+    button {
+        width: 80%;
+    }
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+li{
+  position: relative;
+  top: 60px;
+}
+footer{
+  color: floralwhite;
+  position: relative;
+  top: 120px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+ 
+}
+
+
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+  }
+
+  nav a {
+    padding: 8px 10px;
+    font-size: 0.95rem;
+  }
+
+  .filmes {
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  }
+}
+
+
+@media (max-width: 480px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    flex-direction: column;
+  }
+
+  .galeria {
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 15px;
+  }
+
+  footer {
+    font-size: 0.8rem;
+  }
+}

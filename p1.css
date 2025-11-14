@@ -1,0 +1,139 @@
+h1 {
+    color: #d995ff;
+    padding: 300px;
+    padding: 200px;
+    font-weight: 400;
+    font-family: serif;
+    text-align: center;
+    background-color: #ffffff; 
+  color: #d995ff;             
+  padding: 10px;            
+  border-radius: 8px;   
+}
+body {
+    background-color: #000000;
+     color: #ffffff;
+    font-weight: 300px;
+    text-align: center;
+}
+a {
+    text-align: center;
+}
+
+div {
+  display: flex;              
+  justify-content: center;      
+  gap: 50px;                      
+  background-color: #d96aff;                  
+  color: white;                
+  padding: 10px 15px;           
+  background-color: #d96aff;
+  border-radius: 8px;           
+  font-family: Arial, sans-serif;
+  transition:  0.3s; 
+   background-color: #d96aff;
+  font-size: 18px;
+}
+img {
+  position: relative;
+  top: 50px;
+  width: 700px;
+}
+p{
+  font-size: 20px;
+  position: relative;
+  top: 30px;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+ 
+}
+footer{
+  color: floralwhite;
+  position: relative;
+  top: 120px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+ 
+}
+span{
+  color: floralwhite;
+  position: relative;
+  top: 50px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  
+}
+li{
+  position: relative;
+  top: 60px;
+}
+
+
+
+.galeria {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap; 
+  gap: 20px;
+  padding: 20px;
+}
+
+
+.galeria img {
+  width: 15%; 
+  height: auto;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.galeria img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+  }
+
+  nav a {
+    padding: 8px 10px;
+    font-size: 0.95rem;
+  }
+
+  .filmes {
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  }
+}
+
+
+@media (max-width: 480px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    flex-direction: column;
+  }
+
+  .galeria {
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 15px;
+  }
+
+  footer {
+    font-size: 0.8rem;
+  }
+}
